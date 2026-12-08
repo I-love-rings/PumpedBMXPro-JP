@@ -1,4 +1,4 @@
-Pumped BMX Pro（Windows版）の非公式日本語化パッチです。メニュー・チュートリアル・チャレンジ・技名などを日本語で表示します（フォント: Zen Maru Gothic）。
+PC 版「Pumped BMX Pro」（Amazon Games 版）を日本語で表示する非公式パッチです。メニュー・チュートリアル・チャレンジ・技名などを日本語で表示します（フォント: Zen Maru Gothic）。
 
 ## 使い方
 1. 下の **Assets** から `PumpedBMXPro_JP_Patch_{VERSION}.zip` をダウンロードして展開

@@ -2,7 +2,7 @@
 ===========================================
 
 ■ 対応
-  Windows 版（Amazon Games 版で動作確認）。同じ Unity 構成の Steam 版でも動く見込みです。
+  PC 版「Pumped BMX Pro」（Amazon Games 版）
 
 ■ インストール
   1. このフォルダの中身（BepInEx フォルダ、winhttp.dll、doorstop_config.ini）を
