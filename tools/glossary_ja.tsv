@@ -1,0 +1,106 @@
+# 手動用語集（最優先）。英語<TAB>日本語
+# - 大文字小文字は区別しません。語尾の s / es（複数形）も同じ訳語になります。
+# - 長い語から優先して照合します（例: "nose manual" は "manual" より先）。
+# - 技名の組み立て（make_rule_ja.py）と Ollama 翻訳（ollama_translate.py）の両方で使います。
+#
+# ---- 技名（トリック）----
+backflip	バックフリップ
+frontflip	フロントフリップ
+barspin	バースピン
+bikeflip	バイクフリップ
+bike varial	バイクバリアル
+body varial	ボディバリアル
+cannonball	キャノンボール
+cliffhanger	クリフハンガー
+darkside	ダークサイド
+deadhanger	デッドハンガー
+decade	ディケイド
+special flip	スペシャルフリップ
+superwhip	スーパーウィップ
+tailwhip	テールウィップ
+feeble	フィーブル
+icepick	アイスピック
+indian	インディアン
+kickout	キックアウト
+nose manual	ノーズマニュアル
+manual	マニュアル
+nac-nac	ナックナック
+nac nac	ナックナック
+no foot can-can	ノーフットカンカン
+no foot can	ノーフットカン
+no hand one foot	ノーハンド・ワンフット
+no hander	ノーハンダー
+can-can	カンカン
+can can	カンカン
+one hand table	ワンハンドテーブル
+table	テーブル
+oppo spin	オッポスピン
+oppo	オッポ
+pendulum	ペンデュラム
+racer	レーサー
+boost	ブースト
+smith	スミス
+suicide	スーサイド
+supercannon	スーパーキャノン
+superman	スーパーマン
+tire grab	タイヤグラブ
+toboggan	トボガン
+toothpick	トゥースピック
+turndown	ターンダウン
+x-up	エックスアップ
+xup	エックスアップ
+grind	グラインド
+spin	スピン
+flip	フリップ
+trick	トリック
+# 回数の修飾語（double / triple / quad / insane → ダブル / トリプル / クアッド / インセイン）は
+# 普通の文（"double press" など）を壊さないよう、技名の組み立て（make_rule_ja.py）だけで使います。
+# ---- ゲーム用語 ----
+pump	パンプ
+gap	ギャップ
+roller	ローラー
+rail	レール
+bell	ベル
+photographer	カメラマン
+challenge	チャレンジ
+skill challenge	スキルチャレンジ
+score challenge	スコアチャレンジ
+level score	コーススコア
+trick score	トリックスコア
+high score	ハイスコア
+leaderboard	ランキング
+tutorial	チュートリアル
+rider	ライダー
+megaboost	メガブースト
+megaflip	メガフリップ
+megaspin	メガスピン
+slow-mo	スローモー
+slowmo	スローモー
+big head mode	ビッグヘッドモード
+bighead mode	ビッグヘッドモード
+glitch mode	グリッチモード
+bronze	ブロンズ
+silver	シルバー
+gold	ゴールド
+platinum	プラチナ
+T1	T1
+T2	T2
+T3	T3
+# ---- 自転車のパーツ ----
+chainring	チェーンリング
+crank	クランク
+fork	フォーク
+frame	フレーム
+grip	グリップ
+handlebar	ハンドルバー
+hardware	ボルト類
+hub	ハブ
+pedal	ペダル
+peg	ペグ
+rim	リム
+seatpost	シートポスト
+seat	サドル
+spoke	スポーク
+stem	ステム
+tire wall	タイヤウォール
+tire	タイヤ

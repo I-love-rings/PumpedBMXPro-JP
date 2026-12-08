@@ -1,0 +1,53 @@
+Pumped BMX Pro 日本語化パッチ 作業フォルダ
+==========================================
+
+ゲームのしくみ（調査結果）
+  - Unity 2018.2.14f1 / 64bit / Mono。TextMeshPro は旧版（動的フォント非対応）。
+  - 文字列は PumpedBMXPro_Data\sharedassets0.assets の TextAsset（XML）3つ:
+      stringtable（803件）、common_strings（66件）、platform_strings（空）
+    形式: <text key="Trick Names/backflip" en="Backflip" fr="..." de="..." es="..." ru="..."/>
+  - Curve.Localisation.Localiser（CUPS.dll）が言語コードの属性を読む。日本語の言語コード "ja" と
+    eLanguage.Japanese はコード上に既にあるが、許可言語が "en fr es de ru" に限られている。
+  - 言語の保存キーは currentLanguage（LanguageToggleController）。PC 版には言語ボタンが表示されない。
+  - フォントは SimpleStamp-Regular SDF と LiberationSans SDF。
+
+パッチの方式
+  - BepInEx 5（x64）+ Harmony のプラグイン PumpedBMXJP.dll（src\PumpedBMXJP.cs）。
+  - 常に日本語（設定 AlwaysJapanese = true、既定）。日本語のときは英語を読み込んでから訳文で上書き。
+  - Zen Maru Gothic Bold の SDF アトラス（src\SdfAtlasGen.cs で生成）から TMP_FontAsset を組み立て、
+    ゲームの全フォントのフォールバックに登録。
+
+フォルダ構成
+  配布用\            … 配布物の中身（ゲームフォルダにそのままコピーする構成）
+  PumpedBMXPro_JP_Patch_v1.0.0.zip … 配布用 zip（make_release で作成）
+  fonts\             … Zen Maru Gothic（googlefonts/zen-marugothic）と OFL.txt
+  src\
+     PumpedBMXJP.cs / build_plugin.py   プラグインのソースとビルド
+     SdfAtlasGen.cs / build_atlas.py    SDF アトラスの生成
+     extract_en_strings.py              ゲームから英語原文を抽出 → tools\en_strings.json
+  tools\
+     en_strings.json          英語原文（868項目。配布物には入れない）
+     glossary_ja.tsv          手動用語集（技名・パーツ名・ゲーム用語。大文字小文字・複数形を無視して照合）
+     make_rule_ja.py          技名・レベルチャレンジを用語集から規則で組み立て → rule_ja.json
+     manual_ja.json           キーごとの手動訳（最優先。"=" は英語のまま）
+     normalize_ja.tsv         後処理ルール（記号の統一、揺れた表記→正しい表記）
+     ollama_translate.py/.bat Ollama 翻訳（PLaMo 2 Translate）。残りの UI・チュートリアル文を訳す
+     auto_glossary_ja.tsv     自動用語集（コース名。翻訳時に生成）
+     translation_ja.json      翻訳結果（英語・日本語・キー）
+     consistency_report.txt   表記揺れ・用語不一致・未訳のレポート
+     make_charset.py          アトラスに入れる文字セット（訳文の文字 + JIS 第1水準）
+     make_release.py/.bat     訳文を 配布用\…\translation_ja.tsv（キーと訳文だけ）に書き出して zip を作る
+  work\              … 作業用（SdfAtlasGen.exe、アトラスのプレビュー画像など）
+
+手順
+  1. 原文抽出:     py -3 src\extract_en_strings.py
+  2. 規則訳:       py -3 tools\make_rule_ja.py
+  3. AI 翻訳:      tools\translate_with_ollama.bat
+                   （ollama pull mitmul/plamo-2-translate:Q4_K_M が必要。途中で止めても続きから再開）
+     名詞の訳を直すとき: glossary_ja.tsv を直す → make_rule_ja.py → translate_with_ollama.bat --force
+     揺れが残ったとき: normalize_ja.tsv に「揺れ<TAB>正」を追加 → translate_with_ollama.bat --normalize-only
+     PLaMo が HTTP 500 などで訳せなかった項目は translation_ja_failed.txt に出るので manual_ja.json で補う
+  4. フォント:     py -3 src\build_atlas.py   （訳文で新しい文字を使ったとき）
+  5. プラグイン:   py -3 src\build_plugin.py
+  6. 配布物:       tools\make_release.bat
+     ゲームにも入れて確認: make_release.bat --install "D:\Amazon Games\Library\Pumped BMX Pro"

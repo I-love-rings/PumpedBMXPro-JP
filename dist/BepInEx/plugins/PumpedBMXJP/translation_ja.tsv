@@ -1,0 +1,821 @@
+# Pumped BMX Pro 日本語訳（キー<TAB>訳文）。改行は \n。ゲーム中に F10 で読み直せます。
+XboxControllerMessage	コントローラーが切断されました。\n再試行するには、いずれかのコントローラーを\n接続し、以前のプロファイルに\nサインインするか、メニューを選択してメインメニュー\nに戻り、未保存の進行状況をすべて失ってください。
+XboxProfileMessage	プロファイルの状態が変更されました。\n以前のプロファイルに\nサインインして再試行を選択するか、\nメニューを選択してメインメニュー\nに戻り、未保存の作業データをすべて失います
+PS4NetworkErrorContinue_ps	₻ 戻る
+PSNage_ps	年齢制限のため、このアプリケーションでは PlayStation™Network の機能をご利用いただけません。
+error_patch_ps	ネットワーク機能を使用するには、アプリケーションを更新する必要があります。
+cloudSyncDesc_ps	進行状況をクラウドと同期します。
+cloudSyncDisconnect_ps	（クラウドから切断中）
+cloudSynced_ps	同期済み
+cloudSyncFailed_ps	クロスセーブに失敗しました。
+cloudSyncing_ps	同期中…
+cloudSyncUnavailable_ps	PlayStation™Network からサインアウトされました。クロスセーブは利用できません。
+cloudSyncUnavailableSignIn_ps	クロスセーブを利用するには、PlayStation™Networkにサインインしてください。
+crossSave_which_ps	どのセーブゲームを使用しますか？
+crossSave_which_cloud_ps	クラウド
+cross_save_sure_1_ps	本当に実行しますか？ これにより現在のクラウド保存データが上書きされます！
+cross_save_sure_2_ps	本当に実行しますか？ これによりローカル保存データが上書きされます！
+cross_save_upload_ps	保存データをアップロード中…
+cross_save_download_ps	クラウドセーブのダウンロードを試みています…
+cloudsync_savedone_ps	クラウドへのアップロードが成功しました。
+cloudsync_loaddone_ps	クラウド保存が正常にダウンロードされました。
+UI_QUEUED	*送信待ち
+controls_page_unassigned	未割り当て
+controls_page_assign	割り当てる
+controls_page_dontleave	すべての入力が割り当てられるまで、このページを離れることはできません。
+OPTIONS_SCREENSIZE_ps	画面サイズ
+MAINMENU_SCREENSIZE_1_ps	上下で画面サイズを調整し、
+MAINMENU_SCREENSIZE_2_ps	⃊ で決定、\n₻ でキャンセル
+Back_Xb1	⃾ 戻る
+Back_PS	₻ 戻る
+play_PS	⃊ プレイ
+play_Xb1	<sprite=1> プレイ
+Confirm_xb1	⃽ 決定
+Confirm_PS	⃊ 決定
+Confirm_PC	決定
+cloudsync_connecting_ps	クラウドに接続中…
+Change Profile_Short	プロファイル
+Change Profile	プロファイルを変更
+helpXbox	ヘルプ
+Manual_Connect_AllPlatforms	スコアはローカルに保存され、PlayStation™Networkに接続してランキングを表示した際にアップロードされます。
+Back_WiiU_Xb1	⃾ 戻る
+XboxErrorUserChanged	プロファイルが変更されました。\nメインメニューに戻ります。\n\n続行するには ⃽ を押してください。
+XboxAccountPicker	プロファイルを変更
+XboxPressAToStart	${IA.MenuConfirm} を押して開始します
+SonyPressXToStart	開始するには ⃊ を押してください
+YES	はい
+NO	いいえ
+Select	選択
+In Game	ゲーム内
+In Menu	メニュー内
+leaderboard_downloading	データ取得中
+leaderboard_failed_age_ps	年齢制限のため、このアプリケーションでは PlayStation™Network の機能をご利用いただけません。
+leaderboard_failed_patch_ps	ネットワーク機能を使用するには、アプリケーションを更新する必要があります。
+leaderboard_failed_sign_in_ps	ランキングを表示するには、PlayStation™Networkにサインインしてください。
+leaderboard_failed_connection	オフラインか、接続が切れています。
+leaderboard_failed_connection_ps	PlayStation™Network からサインアウトされました。ランキング を表示するには、PlayStation™Network に接続してください。
+leaderboard_failed_unknown	ランキングを取得できませんでした。
+leaderboard_empty	ランキングはまだありません
+SaveGameSubTitle	セーブデータ
+player_one_progress_ps	トロフィーに向けた進捗はプレーヤー 1 のみ追跡されます
+player_one_progress_xb1	達成度と統計情報の進捗状況はプレーヤー 1 のみ追跡されます
+Bike Parts/chainring	チェーンリング
+Bike Parts/cranks	クランク
+Bike Parts/forks	フォーク
+Bike Parts/frame	フレーム
+Bike Parts/grips	グリップ
+Bike Parts/handlebars	ハンドルバー
+Bike Parts/hardware	ボルト類
+Bike Parts/hubs	ハブ
+Bike Parts/pedals	ペダル
+Bike Parts/pegs	ペグ
+Bike Parts/rims	リム
+Bike Parts/seat	サドル
+Bike Parts/seatpost	シートポスト
+Bike Parts/spokes	スポーク
+Bike Parts/stem	ステム
+Bike Parts/tire_walls	タイヤウォール
+Bike Parts/tires	タイヤ
+Buttons/next_tutorial	次のチュートリアル
+Buttons/oppo_spin	オッポスピン
+Buttons/pump_button	パンプ
+Buttons/record_run	走りを録画
+Buttons/restart_tutorial	チュートリアルをやり直す
+Buttons/skip_tutorial	スキップ
+Buttons/spin_button	スピン
+Buttons/tutorial_select	チュートリアル選択
+In Game/bronze_level_score	<#977450>ブロンズ</color> コーススコア
+In Game/bronze_trick_score	<#977450>ブロンズ</color> トリックスコア
+In Game/gold_level_score	<#eaca00>ゴールド</color> コーススコア
+In Game/gold_trick_score	<#eaca00>ゴールド</color> トリックスコア
+In Game/no_button	いいえ
+In Game/oppo	オッポ
+In Game/platinum_level_score	<#81dbff>プラチナ</color> コーススコア
+In Game/platinum_trick_score	<#81dbff>プラチナ</color> トリックスコア
+In Game/recording_detais	「はい」を選ぶとインスタントリプレイが見られます！
+In Game/recording_header	録画を有効にしますか？
+In Game/save	保存
+In Game/saved	保存しました
+In Game/saving	保存中…
+In Game/share	共有
+In Game/silver_level_score	<#8f8f8f>シルバー</color> コーススコア
+In Game/silver_trick_score	<#8f8f8f>シルバー</color> トリックスコア
+In Game/skill_challenge_1_complete	チャレンジ1 達成
+In Game/skill_challenge_2_complete	チャレンジ2 達成
+In Game/skill_challenge_3_complete	チャレンジ3 達成
+In Game/skill_challenge_4_complete	チャレンジ4 達成
+In Game/tricks_in_line	ライン内のトリック: {num}
+In Game/yes_button	はい
+Language	日本語
+Level Challenges/World 1/Level_1_Challenge_1	コースを完走する
+Level Challenges/World 1/Level_1_Challenge_2	バックフリップを決める
+Level Challenges/World 1/Level_1_Challenge_3	360を決める
+Level Challenges/World 1/Level_1_Challenge_4	テールウィップを決める
+Level Challenges/World 1/Level_10_Challenge_1	コースを完走する
+Level Challenges/World 1/Level_10_Challenge_2	テールウィップ > バースピンを決める
+Level Challenges/World 1/Level_10_Challenge_3	360 テールウィップ > バースピンを決める
+Level Challenges/World 1/Level_10_Challenge_4	360 バックフリップ テールウィップを決める
+Level Challenges/World 1/Level_2_Challenge_1	コースを完走する
+Level Challenges/World 1/Level_2_Challenge_2	360を決める
+Level Challenges/World 1/Level_2_Challenge_3	360 バースピンを決める
+Level Challenges/World 1/Level_2_Challenge_4	1回の走行で360を2回決める
+Level Challenges/World 1/Level_3_Challenge_1	コースを完走する
+Level Challenges/World 1/Level_3_Challenge_2	ターンダウンを決める
+Level Challenges/World 1/Level_3_Challenge_3	バックフリップ ターンダウンを決める
+Level Challenges/World 1/Level_3_Challenge_4	1回の走行でバックフリップを3回決める
+Level Challenges/World 1/Level_4_Challenge_1	コースを完走する
+Level Challenges/World 1/Level_4_Challenge_2	ノーハンダーを決める
+Level Challenges/World 1/Level_4_Challenge_3	フロントフリップを決める
+Level Challenges/World 1/Level_4_Challenge_4	フロントフリップ ノーハンダーを決める
+Level Challenges/World 1/Level_5_Challenge_1	コースを完走する
+Level Challenges/World 1/Level_5_Challenge_2	360 バックフリップを決める
+Level Challenges/World 1/Level_5_Challenge_3	360 フロントフリップを決める
+Level Challenges/World 1/Level_5_Challenge_4	1回の走行でフロントフリップを3回決める
+Level Challenges/World 1/Level_6_Challenge_1	コースを完走する
+Level Challenges/World 1/Level_6_Challenge_2	トボガンを決める
+Level Challenges/World 1/Level_6_Challenge_3	360 トボガンを決める
+Level Challenges/World 1/Level_6_Challenge_4	バックフリップ トボガンを決める
+Level Challenges/World 1/Level_7_Challenge_1	コースを完走する
+Level Challenges/World 1/Level_7_Challenge_2	カンカンを決める
+Level Challenges/World 1/Level_7_Challenge_3	720を決める
+Level Challenges/World 1/Level_7_Challenge_4	720 カンカンを決める
+Level Challenges/World 1/Level_8_Challenge_1	コースを完走する
+Level Challenges/World 1/Level_8_Challenge_2	バックフリップ テールウィップを決める
+Level Challenges/World 1/Level_8_Challenge_3	バックフリップ ダブルバースピンを決める
+Level Challenges/World 1/Level_8_Challenge_4	バックフリップ バースピン > バースピンを決める
+Level Challenges/World 1/Level_9_Challenge_1	コースを完走する
+Level Challenges/World 1/Level_9_Challenge_2	テールウィップ > トボガンを決める
+Level Challenges/World 1/Level_9_Challenge_3	360 テールウィップ > ノーハンダーを決める
+Level Challenges/World 1/Level_9_Challenge_4	バックフリップ テールウィップ > ノーハンダーを決める
+Level Challenges/World 2/Level_1_Challenge_1	アイスピックを決める
+Level Challenges/World 2/Level_1_Challenge_2	ノーズマニュアルを決める
+Level Challenges/World 2/Level_1_Challenge_3	ディケイドを決める
+Level Challenges/World 2/Level_1_Challenge_4	カメラマンの前でノーハンダーを決める
+Level Challenges/World 2/Level_10_Challenge_1	コースを完走する
+Level Challenges/World 2/Level_10_Challenge_2	ノーズマニュアル > バースピンを決める
+Level Challenges/World 2/Level_10_Challenge_3	カメラマンの前でノーズマニュアルを決める
+Level Challenges/World 2/Level_10_Challenge_4	ジャンプ7回以内でコースを完走する
+Level Challenges/World 2/Level_2_Challenge_1	コースを完走する
+Level Challenges/World 2/Level_2_Challenge_2	バックフリップ スーパーマンを決める
+Level Challenges/World 2/Level_2_Challenge_3	バックフリップ クリフハンガーを決める
+Level Challenges/World 2/Level_2_Challenge_4	カメラマンの前でバックフリップ ノーハンダーを決める
+Level Challenges/World 2/Level_3_Challenge_1	コースを完走する
+Level Challenges/World 2/Level_3_Challenge_2	50-50 > バースピンを決める
+Level Challenges/World 2/Level_3_Challenge_3	バースピン > アイスピックを決める
+Level Challenges/World 2/Level_3_Challenge_4	トゥースピックを決める
+Level Challenges/World 2/Level_4_Challenge_1	コースを完走する
+Level Challenges/World 2/Level_4_Challenge_2	キックアウトを決める
+Level Challenges/World 2/Level_4_Challenge_3	キックアウト > ターンダウンを決める
+Level Challenges/World 2/Level_4_Challenge_4	ジャンプ3回以内でコースを完走する
+Level Challenges/World 2/Level_5_Challenge_1	コースを完走する
+Level Challenges/World 2/Level_5_Challenge_2	720 バックフリップを決める
+Level Challenges/World 2/Level_5_Challenge_3	720 スーサイドを決める
+Level Challenges/World 2/Level_5_Challenge_4	720 バックフリップ スーサイドを決める
+Level Challenges/World 2/Level_6_Challenge_1	コースを完走する
+Level Challenges/World 2/Level_6_Challenge_2	1回の走行でトゥースピックを2回決める
+Level Challenges/World 2/Level_6_Challenge_3	トゥースピック > バースピンを決める
+Level Challenges/World 2/Level_6_Challenge_4	マニュアル > トゥースピックを決める
+Level Challenges/World 2/Level_7_Challenge_1	コースを完走する
+Level Challenges/World 2/Level_7_Challenge_2	1回の走行でバックフリップを4回決める
+Level Challenges/World 2/Level_7_Challenge_3	1回の走行でダブルバースピンを4回決める
+Level Challenges/World 2/Level_7_Challenge_4	ダブルバックフリップ バイクフリップを決める
+Level Challenges/World 2/Level_8_Challenge_1	コースを完走する
+Level Challenges/World 2/Level_8_Challenge_2	50-50を決める
+Level Challenges/World 2/Level_8_Challenge_3	マニュアル > アイスピックを決める
+Level Challenges/World 2/Level_8_Challenge_4	ノーズマニュアル > トゥースピックを決める
+Level Challenges/World 2/Level_9_Challenge_1	コースを完走する
+Level Challenges/World 2/Level_9_Challenge_2	カメラマンの前でテールウィップを決める
+Level Challenges/World 2/Level_9_Challenge_3	カメラマンの前で360 テールウィップを決める
+Level Challenges/World 2/Level_9_Challenge_4	マニュアル > ターンダウンを決める
+Level Challenges/World 3/Level_1_Challenge_1	オッポスピンを決める
+Level Challenges/World 3/Level_1_Challenge_2	1回の走行でターンダウンを合計3秒キープする
+Level Challenges/World 3/Level_1_Challenge_3	テールウィップでベルを鳴らす
+Level Challenges/World 3/Level_1_Challenge_4	1回の走行でレーサーを2回決める
+Level Challenges/World 3/Level_10_Challenge_1	バースピン > 50-50 > バースピンを決める
+Level Challenges/World 3/Level_10_Challenge_2	バースピン > トゥースピック > オッポ 360を決める
+Level Challenges/World 3/Level_10_Challenge_3	カメラマンの前でフロントフリップ ターンダウンを決める
+Level Challenges/World 3/Level_10_Challenge_4	360 スーサイドでベルを鳴らす
+Level Challenges/World 3/Level_2_Challenge_1	360 > アイスピックを決める
+Level Challenges/World 3/Level_2_Challenge_2	50-50 > バックフリップを決める
+Level Challenges/World 3/Level_2_Challenge_3	50-50 > バックフリップ テールウィップ > トゥースピックを決める
+Level Challenges/World 3/Level_2_Challenge_4	オッポ 360でベルを鳴らす
+Level Challenges/World 3/Level_3_Challenge_1	カメラマンの前でスーサイドを決める
+Level Challenges/World 3/Level_3_Challenge_2	1回の走行でオッポ 360を4回決める
+Level Challenges/World 3/Level_3_Challenge_3	1回の走行でテーブルを合計6秒キープする
+Level Challenges/World 3/Level_3_Challenge_4	バースピン > ディケイドを決める
+Level Challenges/World 3/Level_4_Challenge_1	360 ワンハンドテーブルを決める
+Level Challenges/World 3/Level_4_Challenge_2	オッポ 360 カンカンを決める
+Level Challenges/World 3/Level_4_Challenge_3	オッポ 360 ノーハンダー > ターンダウンを決める
+Level Challenges/World 3/Level_4_Challenge_4	バックフリップ ノーフットカンを決める
+Level Challenges/World 3/Level_5_Challenge_1	カメラマンの前でバックフリップ スーサイド > アイスピックを決める
+Level Challenges/World 3/Level_5_Challenge_2	ダブルテールウィップ > 50-50を決める
+Level Challenges/World 3/Level_5_Challenge_3	バックフリップ ディケイドを決める
+Level Challenges/World 3/Level_5_Challenge_4	オッポ 720 トボガンを決める
+Level Challenges/World 3/Level_6_Challenge_1	1回の走行でバイクフリップを3回決める
+Level Challenges/World 3/Level_6_Challenge_2	オッポ 360 バイクフリップを決める
+Level Challenges/World 3/Level_6_Challenge_3	バイクフリップ > マニュアル > バースピンを決める
+Level Challenges/World 3/Level_6_Challenge_4	マニュアル > 360 ディケイドを決める
+Level Challenges/World 3/Level_7_Challenge_1	テールウィップ > スーサイドを決める
+Level Challenges/World 3/Level_7_Challenge_2	オッポ 360 スーサイドでベルを鳴らす
+Level Challenges/World 3/Level_7_Challenge_3	ダブルバックフリップ > 50-50 > マニュアルを決める
+Level Challenges/World 3/Level_7_Challenge_4	720 ノーハンダー > トゥースピック > マニュアル > バースピンを決める
+Level Challenges/World 3/Level_8_Challenge_1	カメラマンの前でオッポ 360 ターンダウンを決める
+Level Challenges/World 3/Level_8_Challenge_2	1回の走行でワンハンドテーブルを合計6秒キープする
+Level Challenges/World 3/Level_8_Challenge_3	オッポ 360 ダブルテールウィップを決める
+Level Challenges/World 3/Level_8_Challenge_4	最後のジャンプでトリプルバックフリップを決める
+Level Challenges/World 3/Level_9_Challenge_1	テールウィップ > マニュアルを決める
+Level Challenges/World 3/Level_9_Challenge_2	オッポ 720 バックフリップを決める
+Level Challenges/World 3/Level_9_Challenge_3	ローラーギャップでテールウィップを決める
+Level Challenges/World 3/Level_9_Challenge_4	1回の走行でマニュアルを合計3秒キープする
+Level Challenges/World 4/Level_1_Challenge_1	ダークサイドを決める
+Level Challenges/World 4/Level_1_Challenge_2	ギャップで360を決める
+Level Challenges/World 4/Level_1_Challenge_3	スピンなしで15000点を獲得する
+Level Challenges/World 4/Level_1_Challenge_4	ディケイド > マニュアル > バースピンを決める
+Level Challenges/World 4/Level_10_Challenge_1	ダブルバースピンを5回決める
+Level Challenges/World 4/Level_10_Challenge_2	720 キャノンボールでベルを鳴らす
+Level Challenges/World 4/Level_10_Challenge_3	カメラマンの前でスーサイド > ノーズマニュアル > キャノンボールを決める
+Level Challenges/World 4/Level_10_Challenge_4	ギャップでトリプルバックフリップ デッドハンガーを決める
+Level Challenges/World 4/Level_2_Challenge_1	バースピン > アイスピックを決める
+Level Challenges/World 4/Level_2_Challenge_2	カメラマンの前でバックフリップ スーパーウィップを決める
+Level Challenges/World 4/Level_2_Challenge_3	1080を決める
+Level Challenges/World 4/Level_2_Challenge_4	アイスピック > マニュアル > バースピンを決める
+Level Challenges/World 4/Level_3_Challenge_1	バースピン > ダークサイドを決める
+Level Challenges/World 4/Level_3_Challenge_2	360 バースピン > ダークサイドを決める
+Level Challenges/World 4/Level_3_Challenge_3	720 ダークサイドを決める
+Level Challenges/World 4/Level_3_Challenge_4	最後のジャンプでノーズマニュアル > バースピンを決める
+Level Challenges/World 4/Level_4_Challenge_1	トゥースピック > 50-50を決める
+Level Challenges/World 4/Level_4_Challenge_2	3本のレールすべてでアイスピックを決める
+Level Challenges/World 4/Level_4_Challenge_3	トゥースピック > ノーフットカンを決める
+Level Challenges/World 4/Level_4_Challenge_4	アイスピック > バースピン > アイスピックを決める
+Level Challenges/World 4/Level_5_Challenge_1	台でノーズマニュアルを決める
+Level Challenges/World 4/Level_5_Challenge_2	1回の走行でボディバリアルを4回決める
+Level Challenges/World 4/Level_5_Challenge_3	ノーズマニュアル > フロントフリップを決める
+Level Challenges/World 4/Level_5_Challenge_4	トボガン > ナックナックでゴールラインを越える
+Level Challenges/World 4/Level_6_Challenge_1	1回の走行でスーサイドを合計6秒キープする
+Level Challenges/World 4/Level_6_Challenge_2	ノーハンダーとスーサイドだけで15000点以上を獲得する
+Level Challenges/World 4/Level_6_Challenge_3	キックアウトでベルを鳴らす
+Level Challenges/World 4/Level_6_Challenge_4	オッポ 360 クリフハンガーでギャップを越える
+Level Challenges/World 4/Level_7_Challenge_1	1回の走行でマニュアルを合計3秒キープする
+Level Challenges/World 4/Level_7_Challenge_2	カメラマンの前でバースピン > マニュアルを決める
+Level Challenges/World 4/Level_7_Challenge_3	360 カンカン > ノーフットカンを決める
+Level Challenges/World 4/Level_7_Challenge_4	720 カンカン > ペンデュラムを決める
+Level Challenges/World 4/Level_8_Challenge_1	マニュアル > スーパーマンを決める
+Level Challenges/World 4/Level_8_Challenge_2	バースピン > ノーズマニュアル > スーパーマンを決める
+Level Challenges/World 4/Level_8_Challenge_3	オッポ 360 ナックナックでギャップを越える
+Level Challenges/World 4/Level_8_Challenge_4	トゥースピック > フロントフリップ バイクフリップを決める
+Level Challenges/World 4/Level_9_Challenge_1	インセインバースピンを決める
+Level Challenges/World 4/Level_9_Challenge_2	1440を決める
+Level Challenges/World 4/Level_9_Challenge_3	クアッドバックフリップを決める
+Level Challenges/World 4/Level_9_Challenge_4	バースピン > バイクバリアル > バースピンを決める
+Level Challenges/World 5/Level_1_Challenge_1	最初のジャンプでフロントフリップ テールウィップを決める
+Level Challenges/World 5/Level_1_Challenge_2	360 キックアウト > ダークサイドを決める
+Level Challenges/World 5/Level_1_Challenge_3	オッポ 360 スーパーウィップ > テールウィップを決める
+Level Challenges/World 5/Level_1_Challenge_4	カメラマンの前でオッポ 360 ボディバリアルを決める
+Level Challenges/World 5/Level_10_Challenge_1	カメラマンの前でバイクバリアルを決める
+Level Challenges/World 5/Level_10_Challenge_2	フロントフリップ キックアウトでベルを鳴らす
+Level Challenges/World 5/Level_10_Challenge_3	ギャップで360 ダークサイドを決める
+Level Challenges/World 5/Level_10_Challenge_4	最後のジャンプでオッポ 1440を決める
+Level Challenges/World 5/Level_2_Challenge_1	クリフハンガーを合計6秒キープする
+Level Challenges/World 5/Level_2_Challenge_2	オッポ 360を8回決める
+Level Challenges/World 5/Level_2_Challenge_3	バイクフリップ > トボガンを決める
+Level Challenges/World 5/Level_2_Challenge_4	ギャップでペンデュラムを決める
+Level Challenges/World 5/Level_3_Challenge_1	丸太でノーズマニュアルを決める
+Level Challenges/World 5/Level_3_Challenge_2	2本の丸太の両方でノーズマニュアル > バースピンを決める
+Level Challenges/World 5/Level_3_Challenge_3	2本の丸太の両方でトボガン > ノーズマニュアル > バースピンを決める
+Level Challenges/World 5/Level_3_Challenge_4	2本の丸太の両方でテールウィップ > マニュアル > キャノンボールを決める
+Level Challenges/World 5/Level_4_Challenge_1	50-50 > フロントフリップ クリフハンガーを決める
+Level Challenges/World 5/Level_4_Challenge_2	トゥースピック > ターンダウンを決める
+Level Challenges/World 5/Level_4_Challenge_3	1回の走行でアイスピックを3回決める
+Level Challenges/World 5/Level_4_Challenge_4	1ラインでトリックを7回つなげる
+Level Challenges/World 5/Level_5_Challenge_1	板でキャノンボール > ノーズマニュアルを決める
+Level Challenges/World 5/Level_5_Challenge_2	オッポ 360 スーパーウィップでベルを鳴らす
+Level Challenges/World 5/Level_5_Challenge_3	ギャップでエックスアップを決める
+Level Challenges/World 5/Level_5_Challenge_4	1回の走行でバースピンを13回決める
+Level Challenges/World 5/Level_6_Challenge_1	カメラマンの前でスーサイドを決める
+Level Challenges/World 5/Level_6_Challenge_2	最後のジャンプでオッポ 360 トリプルバックフリップを決める
+Level Challenges/World 5/Level_6_Challenge_3	1回の走行でエックスアップを合計10秒キープする
+Level Challenges/World 5/Level_6_Challenge_4	1440 クリフハンガーを決める
+Level Challenges/World 5/Level_7_Challenge_1	すべてのレールで50-50を決める
+Level Challenges/World 5/Level_7_Challenge_2	アイスピック > 360 テールウィップ > アイスピックを決める
+Level Challenges/World 5/Level_7_Challenge_3	360 ワンハンドテーブル > マニュアル > アイスピック > マニュアル > スーサイドを決める
+Level Challenges/World 5/Level_7_Challenge_4	50-50 > フロントフリップ ディケイドを決める
+Level Challenges/World 5/Level_8_Challenge_1	バイクフリップ > バースピンを決める
+Level Challenges/World 5/Level_8_Challenge_2	バイクフリップ > ダブルテールウィップを決める
+Level Challenges/World 5/Level_8_Challenge_3	スーパーマンとスーパーウィップだけで20000点以上を獲得する
+Level Challenges/World 5/Level_8_Challenge_4	ギャップでキックアウトを決める
+Level Challenges/World 5/Level_9_Challenge_1	カメラマンの前でオッポ 360 ダブルテールウィップを決める
+Level Challenges/World 5/Level_9_Challenge_2	オッポ 360 > 50-50 > 360を決める
+Level Challenges/World 5/Level_9_Challenge_3	ボディバリアル > 50-50 > バックフリップ バースピンを決める
+Level Challenges/World 5/Level_9_Challenge_4	ノーハンダー 360 バックフリップ > 50-50 > 360 バックフリップ テールウィップ > マニュアル > バースピンを決める
+Level Challenges/World 6/Level_1_Challenge_1	カメラマンの前で720 ボディバリアルを決める
+Level Challenges/World 6/Level_1_Challenge_2	1080 ペンデュラム > ペンデュラムを決める
+Level Challenges/World 6/Level_1_Challenge_3	ペンデュラム > アイスピック > マニュアル > 50-50 > スーパーウィップを決める
+Level Challenges/World 6/Level_1_Challenge_4	オッポ 360 > 50-50 > 360 > マニュアル > オッポ 360 > アイスピック > 360を決める
+Level Challenges/World 6/Level_10_Challenge_1	カメラマンの前でオッポ 360 バイクフリップ > マニュアル > 360 クリフハンガーを決める
+Level Challenges/World 6/Level_10_Challenge_2	50-50 > 360 ターンダウン > マニュアル > 360 テールウィップ > マニュアル > 720 ノーハンダー > ターンダウンを決める
+Level Challenges/World 6/Level_10_Challenge_3	最初のジャンプでトリプルバックフリップ ノーハンダーを決める
+Level Challenges/World 6/Level_10_Challenge_4	2160 テーブルを決める
+Level Challenges/World 6/Level_2_Challenge_1	カメラマンの前で720 ナックナックを決める
+Level Challenges/World 6/Level_2_Challenge_2	スーパーウィップ > バースピン > テールウィップを決める
+Level Challenges/World 6/Level_2_Challenge_3	オッポ 1080 トリプルディケイドを決める
+Level Challenges/World 6/Level_2_Challenge_4	ギャップで720 バイクバリアル > バイクフリップを決める
+Level Challenges/World 6/Level_3_Challenge_1	すべてのジャンプで360 ダークサイドを決める
+Level Challenges/World 6/Level_3_Challenge_2	最後のジャンプで1080 ノーハンダー > スーサイドを決める
+Level Challenges/World 6/Level_3_Challenge_3	360 テールウィップ > マニュアル > 360 スーパーウィップを決める
+Level Challenges/World 6/Level_3_Challenge_4	オッポ 720 ボディバリアルを決める
+Level Challenges/World 6/Level_4_Challenge_1	ギャップでバックフリップ テーブルを決める
+Level Challenges/World 6/Level_4_Challenge_2	アイスピック > テールウィップ > トゥースピックを決める
+Level Challenges/World 6/Level_4_Challenge_3	50-50 > オッポ 360 バックフリップ ディケイドを決める
+Level Challenges/World 6/Level_4_Challenge_4	360 > ノーズマニュアル > マニュアル > トゥースピック > バースピン > マニュアル > 50-50を決める
+Level Challenges/World 6/Level_5_Challenge_1	カメラマンの前で720 スーサイドを決める
+Level Challenges/World 6/Level_5_Challenge_2	1080 クアッドバイクバリアルを決める
+Level Challenges/World 6/Level_5_Challenge_3	オッポ 360 ターンダウン > マニュアル > 360 エックスアップを決める
+Level Challenges/World 6/Level_5_Challenge_4	バックフリップ 360 ノーハンダー > マニュアル > フロントフリップ テールウィップを決める
+Level Challenges/World 6/Level_6_Challenge_1	車の上で360 テーブル > ワンハンドテーブル > テーブルを決める
+Level Challenges/World 6/Level_6_Challenge_2	最後のジャンプでトリプルバックフリップ デッドハンガーを決める
+Level Challenges/World 6/Level_6_Challenge_3	マニュアル > 50-50 > バックフリップ 360 キャノンボールを決める
+Level Challenges/World 6/Level_6_Challenge_4	フロントフリップ オッポ 360 スーパーマン > ノーハンダー > スーパーマンを決める
+Level Challenges/World 6/Level_7_Challenge_1	1440 バックフリップ スーパーウィップを決める
+Level Challenges/World 6/Level_7_Challenge_2	最後のローラーでバースピンを決める
+Level Challenges/World 6/Level_7_Challenge_3	ターンダウン > 50-50 > 360 ナックナックを決める
+Level Challenges/World 6/Level_7_Challenge_4	スーサイド > アイスピック > ダブルバックフリップ ディケイドを決める
+Level Challenges/World 6/Level_8_Challenge_1	1回の走行でノーズマニュアルを3回決める
+Level Challenges/World 6/Level_8_Challenge_2	1ラインでトリックを8回つなげる
+Level Challenges/World 6/Level_8_Challenge_3	1800を決める
+Level Challenges/World 6/Level_8_Challenge_4	すべてのレールでアイスピックを決める
+Level Challenges/World 6/Level_9_Challenge_1	1080 スーパーウィップ > スーパーマン > テールウィップを決める
+Level Challenges/World 6/Level_9_Challenge_2	フロントフリップ バイクバリアル > ボディバリアルを決める
+Level Challenges/World 6/Level_9_Challenge_3	360 キックアウト > ディケイドを決める
+Level Challenges/World 6/Level_9_Challenge_4	1回の走行で360 ノーフットカンカンを8回決める
+Level Details/all_level_score_challenges_completed	コーススコアのチャレンジをすべて達成
+Level Details/all_trick_score_challenges_completed	トリックスコアのチャレンジをすべて達成
+Level Details/complete_the_level	コースを完走する
+Level Details/current_score	スコア {score}
+Level Details/do_a	決める技:
+Level Details/finish_the_line	ラインを完走しよう
+Level Details/for_bronze	{level_score} 点でブロンズ
+Level Details/for_gold	{level_score} 点でゴールド
+Level Details/for_platinum	{level_score} 点でプラチナ
+Level Details/for_silver	{level_score} 点でシルバー
+Level Details/high_score	ハイスコア
+Level Details/level_completed	完走！
+Level Details/level_score	コーススコア
+Level Details/point_trick_for_bronze	{trick_score} 点のトリックでブロンズ
+Level Details/point_trick_for_gold	{trick_score} 点のトリックでゴールド
+Level Details/point_trick_for_platinum	{trick_score} 点のトリックでプラチナ
+Level Details/point_trick_for_silver	{trick_score} 点のトリックでシルバー
+Level Details/score	スコア
+Level Details/skill_challenges	スキルチャレンジ
+Level Details/trick_score	トリックスコア
+Level Names/lvl_1_1_name	チュートリアル #1
+Level Names/lvl_1_10_name	ザ・リズム
+Level Names/lvl_1_2_name	カニング・スタンツ
+Level Names/lvl_1_3_name	ザ・ラスカル
+Level Names/lvl_1_4_name	インディペンデンス
+Level Names/lvl_1_5_name	トリプル・スレット
+Level Names/lvl_1_6_name	ロール・ディープ
+Level Names/lvl_1_7_name	ハンプデイ
+Level Names/lvl_1_8_name	ストーン・コールド
+Level Names/lvl_1_9_name	ワイルドカード
+Level Names/lvl_2_1_name	チュートリアル #2
+Level Names/lvl_2_10_name	ダック・ン・ダイブ
+Level Names/lvl_2_2_name	リアップ
+Level Names/lvl_2_3_name	リメインズ
+Level Names/lvl_2_4_name	ゴー・スロー
+Level Names/lvl_2_5_name	スティルテッド
+Level Names/lvl_2_6_name	ファイアスターター
+Level Names/lvl_2_7_name	ビッグ・ヒッター
+Level Names/lvl_2_8_name	サヴィ
+Level Names/lvl_2_9_name	ランディング・パッド
+Level Names/lvl_3_1_name	チュートリアル #3
+Level Names/lvl_3_10_name	ルック・シャープ
+Level Names/lvl_3_2_name	キャメルバック
+Level Names/lvl_3_3_name	ファスト・レーン
+Level Names/lvl_3_4_name	スローバック
+Level Names/lvl_3_5_name	ボンク
+Level Names/lvl_3_6_name	フォーティー・オンス
+Level Names/lvl_3_7_name	ザ・リッジ
+Level Names/lvl_3_8_name	クラシック
+Level Names/lvl_3_9_name	オートマチック
+Level Names/lvl_4_1_name	チュートリアル #4
+Level Names/lvl_4_10_name	パッチワーク
+Level Names/lvl_4_2_name	ワッキー・レーサー
+Level Names/lvl_4_3_name	デッド・エンド
+Level Names/lvl_4_4_name	スワーブ・ン・カーブ
+Level Names/lvl_4_5_name	リケティ・プレス
+Level Names/lvl_4_6_name	ザ・サルーン
+Level Names/lvl_4_7_name	ビッグ・ウィーラー
+Level Names/lvl_4_8_name	オフ・ザ・レールズ
+Level Names/lvl_4_9_name	ハング・タイト
+Level Names/lvl_5_1_name	ウッドワーク
+Level Names/lvl_5_10_name	バック・トゥ・スクール
+Level Names/lvl_5_2_name	ロールド・アップ
+Level Names/lvl_5_3_name	スタンプト
+Level Names/lvl_5_4_name	フリップド・オフ
+Level Names/lvl_5_5_name	ウォーク・ザ・プランク
+Level Names/lvl_5_6_name	リバート
+Level Names/lvl_5_7_name	テクノ
+Level Names/lvl_5_8_name	バードマン
+Level Names/lvl_5_9_name	ザ・ループ
+Level Names/lvl_6_1_name	ホームワード・バウンド
+Level Names/lvl_6_10_name	ザ・マタドール
+Level Names/lvl_6_2_name	ペニー・レイン
+Level Names/lvl_6_3_name	エルム・ストリート
+Level Names/lvl_6_4_name	ザ・ウェイ
+Level Names/lvl_6_5_name	スピードボール
+Level Names/lvl_6_6_name	ジュラシック
+Level Names/lvl_6_7_name	マリ
+Level Names/lvl_6_8_name	ファイアサイド
+Level Names/lvl_6_9_name	ピストル
+Main Menu/_180s_OFF	180 オフ
+Main Menu/_180s_ON	180 オン
+Main Menu/areYouSure	本当によろしいですか？
+Main Menu/bigHeadMode_OFF	ビッグヘッドモード オフ
+Main Menu/bigHeadMode_ON	ビッグヘッドモード オン
+Main Menu/bohan_should_be_redbull	はい
+Main Menu/choose_part	パーツを選択…
+Main Menu/choose_rider	ライダーを選択
+BikeSelect/completes	${IA.MenuPageLeft} 完成車
+Main Menu/customise_bike	バイクをカスタマイズ
+Main Menu/disabledButton	ロック中
+Main Menu/en	英語
+Main Menu/fr	フランス語
+Main Menu/ge	ドイツ語
+Main Menu/glitchMode_OFF	グリッチモード オフ
+Main Menu/glitchMode_ON	グリッチモード オン
+Main Menu/hucker_should_be_redbull	はい
+Main Menu/it	イタリア語
+Main Menu/loading	読み込み中…
+Main Menu/megaBoost_OFF	メガブースト オフ
+Main Menu/megaBoost_ON	メガブースト オン
+Main Menu/megaFlip_OFF	メガフリップ オフ
+Main Menu/megaFlip_ON	メガフリップ オン
+Main Menu/megaSpin_OFF	メガスピン オフ
+Main Menu/megaSpin_ON	メガスピン オン
+Main Menu/mute	ミュート
+Main Menu/no	いいえ
+Main Menu/recordingNOTAVAILABLE	録画は使用できません
+Main Menu/recordingOFF	録画 オフ
+Main Menu/recordingON	録画 オン
+Main Menu/resetProgress	進行状況をリセット
+Main Menu/review_details	レビューをお願いします。とても励みになります！
+Main Menu/review_header	Pumped、楽しんでる？
+Main Menu/ru	ロシア語
+Main Menu/settings_and_credits	設定とクレジット
+Main Menu/sfx_and_sound	効果音と音楽
+Main Menu/sfx_only	効果音のみ
+Main Menu/slowMo_OFF	スローモー オフ
+Main Menu/slowMo_ON	スローモー オン
+Main Menu/sp	スペイン語
+Main Menu/yes	はい
+Trick Names/backflip	バックフリップ
+Trick Names/doublebackflip	ダブルバックフリップ
+Trick Names/triplebackflip	トリプルバックフリップ
+Trick Names/quadbackflip	クアッドバックフリップ
+Trick Names/insanebackflip	インセインバックフリップ
+Trick Names/barspin	バースピン
+Trick Names/bikeflip	バイクフリップ
+Trick Names/bikevarial	バイクバリアル
+Trick Names/bodyvarial	ボディバリアル
+Trick Names/boost	ブースト
+Trick Names/cannonball	キャノンボール
+Trick Names/cliffhanger	クリフハンガー
+Trick Names/darkside	ダークサイド
+Trick Names/deadhanger	デッドハンガー
+Trick Names/decade	ディケイド
+Trick Names/doublebarspin	ダブルバースピン
+Trick Names/doublebikeflip	ダブルバイクフリップ
+Trick Names/doublebikevarial	ダブルバイクバリアル
+Trick Names/doublebodyvarial	ダブルボディバリアル
+Trick Names/doubledecade	ダブルディケイド
+Trick Names/doublespecialflip	ダブルスペシャルフリップ
+Trick Names/doublesuperwhip	ダブルスーパーウィップ
+Trick Names/doubletailwhip	ダブルテールウィップ
+Trick Names/feeble	フィーブル
+Trick Names/frontflip	フロントフリップ
+Trick Names/doublefrontflip	ダブルフロントフリップ
+Trick Names/triplefrontflip	トリプルフロントフリップ
+Trick Names/quadfrontflip	クアッドフロントフリップ
+Trick Names/insanefrontflip	インセインフロントフリップ
+Trick Names/icepick	アイスピック
+Trick Names/indian	インディアン
+Trick Names/insanebarspin	インセインバースピン
+Trick Names/insanebikeflip	インセインバイクフリップ
+Trick Names/insanebikevarial	インセインバイクバリアル
+Trick Names/insanebodyvarial	インセインボディバリアル
+Trick Names/insanedecade	インセインディケイド
+Trick Names/insanespecialflip	インセインスペシャルフリップ
+Trick Names/insanesuperwhip	インセインスーパーウィップ
+Trick Names/insanetailwhip	インセインテールウィップ
+Trick Names/manual	マニュアル
+Trick Names/motowhip	キックアウト
+Trick Names/nacnac	ナックナック
+Trick Names/nofootcan	ノーフットカン
+Trick Names/nohandonefoot	ノーハンド・ワンフット
+Trick Names/nosemanual	ノーズマニュアル
+Trick Names/nothing	なし
+Trick Names/oldschool	ノーハンダー
+Trick Names/onefootcan	カンカン
+Trick Names/onehandtable	ワンハンドテーブル
+Trick Names/oppo_360	オッポ 360
+Trick Names/oppooneeighty	オッポ 180
+Trick Names/pendulum	ペンデュラム
+Trick Names/quadbarspin	クアッドバースピン
+Trick Names/quadbikeflip	クアッドバイクフリップ
+Trick Names/quadbikevarial	クアッドバイクバリアル
+Trick Names/quadbodyvarial	クアッドボディバリアル
+Trick Names/quaddecade	クアッドディケイド
+Trick Names/quadspecialflip	クアッドスペシャルフリップ
+Trick Names/quadsuperwhip	クアッドスーパーウィップ
+Trick Names/quadtailwhip	クアッドテールウィップ
+Trick Names/racer	レーサー
+Trick Names/smith	スミス
+Trick Names/specialflip	スペシャルフリップ
+Trick Names/suicide	スーサイド
+Trick Names/supercannon	スーパーキャノン
+Trick Names/supermanseat	スーパーマン
+Trick Names/superwhip	スーパーウィップ
+Trick Names/table	テーブル
+Trick Names/tailwhip	テールウィップ
+Trick Names/tiregrab	タイヤグラブ
+Trick Names/toboggan	トボガン
+Trick Names/toothpick	トゥースピック
+Trick Names/triplebarspin	トリプルバースピン
+Trick Names/triplebikeflip	トリプルバイクフリップ
+Trick Names/triplebikevarial	トリプルバイクバリアル
+Trick Names/triplebodyvarial	トリプルボディバリアル
+Trick Names/tripledecade	トリプルディケイド
+Trick Names/triplespecialflip	トリプルスペシャルフリップ
+Trick Names/triplesuperwhip	トリプルスーパーウィップ
+Trick Names/tripletailwhip	トリプルテールウィップ
+Trick Names/turndown	ターンダウン
+Trick Names/xup	エックスアップ
+Tutorial Text/1_0_details	まずは基本を覚えよう。
+Tutorial Text/1_0_header	攻める準備はいい？
+Tutorial Text/1_1_details	押し続けると加速する。
+Tutorial Text/1_10_details	大技を決めてスコアチャレンジを達成しよう。
+Tutorial Text/1_10_header	最高！
+Tutorial Text/1_2_details	ジャンプの頂上で離すとスピードが最大になる。
+Tutorial Text/1_2_header	踏み切りで離す！
+Tutorial Text/1_3_details	…ライダーを操作しよう。
+Tutorial Text/1_4_details	着地斜面の上のほうに降りるとスピード最大！
+Tutorial Text/1_4_header	そしてパンプを押してダイブ！
+Tutorial Text/1_5_details	パンプ＝スピード。高い位置で着地＝ハイスピード。
+Tutorial Text/1_5_header	決まった！
+Tutorial Text/1_6_details	ジャンプの合間もパンプを押し続けてスピードを最大に。
+Tutorial Text/1_6_header	パンプ＝スピード！
+Tutorial Text/1_7_details	踏み切りの頂上でパンプを離そう。
+Tutorial Text/1_7_header	ポイント：
+Tutorial Text/1_8_details	パンプを押してダイブしよう。
+Tutorial Text/1_8_header	おっと！
+Tutorial Text/1_9_details	地面ではパンプを押し続けよう。きみならできる。
+Tutorial Text/1_9_header	おっと！
+Tutorial Text/10_1_header	トリックをキープ
+Tutorial Text/10_2_details	1回の走行でターンダウンを合計3秒キープ
+Tutorial Text/10_2_header	チャレンジ #2
+Tutorial Text/10_3_details	ヒント：技をキープして時間チャレンジを達成しよう！
+Tutorial Text/10_3_header	決まった！
+Tutorial Text/10_4_details	ターンダウンを3秒キープできなかった。きみならできる。
+Tutorial Text/10_4_header	おっと！
+Tutorial Text/11_1_details	バイクをベルに当てよう！
+Tutorial Text/11_1_header	ベルを鳴らせ
+Tutorial Text/11_2_details	テールウィップでベルを鳴らす
+Tutorial Text/11_2_header	チャレンジ #3
+Tutorial Text/11_3_details	チンチンチーン！
+Tutorial Text/11_3_header	決まった！
+Tutorial Text/11_4_details	ベルを鳴らせなかった。きみならできる。
+Tutorial Text/11_4_header	おっと！
+Tutorial Text/12_1_header	ブーストとレーサー
+Tutorial Text/12_2_header	チャレンジ #4
+Tutorial Text/12_3_header	決まった！
+Tutorial Text/12_4_details	レーサーを決められなかった。きみならできる。
+Tutorial Text/12_4_header	おっと！
+Tutorial Text/13_1_details	この標識が見えたら、先にギャップがある！
+Tutorial Text/13_1_header	ギャップ
+Tutorial Text/13_2_details	ギャップで 360 を決めよう
+Tutorial Text/13_2_header	チャレンジ #2
+Tutorial Text/13_3_details	隠れたギャップも探してみよう！
+Tutorial Text/13_3_header	決まった！
+Tutorial Text/13_4_details	ギャップで 360 を決められなかった。きみならできる。
+Tutorial Text/13_4_header	おっと！
+Tutorial Text/14_1_header	オッポスピン
+Tutorial Text/14_2_details	ジャンプでオッポ 360 を決めよう
+Tutorial Text/14_2_header	チャレンジ #1
+Tutorial Text/14_3_details	通常スピンとオッポスピンを織り交ぜよう！
+Tutorial Text/14_3_header	決まった！
+Tutorial Text/14_4_details	オッポ 360 を決められなかった。きみならできる。
+Tutorial Text/14_4_header	おっと！
+Tutorial Text/15_1_details	特定のトリックを使って、または使わずにスコアを稼ごう
+Tutorial Text/15_1_header	上級スコアリング #1
+Tutorial Text/15_2_details	スピンなしで 15000 点を獲得 
+Tutorial Text/15_2_header	チャレンジ #3
+Tutorial Text/15_3_details	お見事。
+Tutorial Text/15_3_header	決まった！
+Tutorial Text/15_4_details	スピンなしで 15000 点を獲得できなかった。
+Tutorial Text/15_4_header	おっと！
+Tutorial Text/16_1_details	マニュアルでトリックをつないで高得点！
+Tutorial Text/16_1_header	上級スコアリング #2
+Tutorial Text/16_2_details	最後のジャンプでディケイド > マニュアル > バースピンを決めよう。
+Tutorial Text/16_2_header	チャレンジ #4
+Tutorial Text/16_3_details	お見事。
+Tutorial Text/16_3_header	決まった！
+Tutorial Text/16_4_details	ディケイド > マニュアル > バースピンを決められなかった。きみならできる。
+Tutorial Text/16_4_header	おっと！
+Tutorial Text/2_1_header	バックフリップとフロントフリップ
+Tutorial Text/2_2_details	バックフリップを決めよう！
+Tutorial Text/2_2_header	チャレンジ #1
+Tutorial Text/2_3_header	決まった！
+Tutorial Text/2_4_details	バックフリップを決められなかった。きみならできる。
+Tutorial Text/2_4_header	おっと！
+Tutorial Text/3_1_details	押し続けるほど速く回る。
+Tutorial Text/3_2_details	360 を決めよう。
+Tutorial Text/3_2_header	チャレンジ #2
+Tutorial Text/3_3_details	スピンを押し続けて 360、720…と回そう。
+Tutorial Text/3_3_header	決まった！
+Tutorial Text/3_4_details	360 を決められなかった。きみならできる。
+Tutorial Text/3_4_header	おっと！
+Tutorial Text/4_2_header	チャレンジ #3
+Tutorial Text/4_3_header	決まった！
+Tutorial Text/4_4_details	テールウィップを決められなかった。きみならできる。
+Tutorial Text/4_4_header	おっと！
+Tutorial Text/5_1_header	グラインドはかんたん。
+Tutorial Text/5_2_details	アイスピックを決めよう。
+Tutorial Text/5_2_header	チャレンジ #1
+Tutorial Text/5_3_header	決まった！
+Tutorial Text/5_4_details	アイスピックを決められなかった。きみならできる。
+Tutorial Text/5_4_header	おっと！
+Tutorial Text/6_1_header	マニュアルもかんたん。
+Tutorial Text/6_2_details	ノーズマニュアルを決めよう。
+Tutorial Text/6_2_header	チャレンジ #2
+Tutorial Text/6_3_header	決まった！
+Tutorial Text/6_4_details	ノーズマニュアルを決められなかった。きみならできる。
+Tutorial Text/6_4_header	おっと！
+Tutorial Text/7_2_header	チャレンジ #3
+Tutorial Text/7_3_details	T2 はトリックごとに解除される。
+Tutorial Text/7_3_header	決まった！
+Tutorial Text/7_4_details	ディケイドを決められなかった。きみならできる。
+Tutorial Text/7_4_header	おっと！
+Tutorial Text/8_1_details	カメラマンの前で指定の技を決めよう。
+Tutorial Text/8_1_header	カメラマン
+Tutorial Text/8_2_details	カメラマンの前でノーハンダーを決めよう。
+Tutorial Text/8_2_header	チャレンジ #4
+Tutorial Text/8_3_header	決まった！
+Tutorial Text/8_4_details	カメラマンを満足させられなかった。きみならできる。
+Tutorial Text/8_4_header	おっと！
+Tutorial Text/9_2_header	チャレンジ #1
+Tutorial Text/9_3_details	ヒント：T3 はトリックごとに解除される
+Tutorial Text/9_3_header	決まった！
+Tutorial Text/9_4_details	ダークサイドを決められなかった。きみならできる。
+Tutorial Text/9_4_header	おっと！
+Unlocks/challenge_til_next_unlock	次の解放まであとチャレンジ {num_challenges}！
+Unlocks/challenges_til_next_unlock	次の解放まであとチャレンジ {num_challenges}！
+Unlocks/unlock_180_header	180 解放！
+Unlocks/unlock_advancedgrinds_details	オプションメニューでフィーブルとスミスが解放されました！ オンの間はハイスコアが保存されません。お遊び用です！
+Unlocks/unlock_advancedgrinds_header	上級グラインド解放！
+Unlocks/unlock_bigheadmode_details	ボヨン、ボヨン、ボヨン。
+Unlocks/unlock_bigheadmode_header	ビッグヘッドモード解放！
+Unlocks/unlock_character_details	やったね。マイク・エイトキンが使えるようになった。さあ攻めよう！
+Unlocks/unlock_character_header	100% 達成！
+Unlocks/unlock_customisation_details	メインメニューに戻って、自分のバイクをカスタマイズしよう！
+Unlocks/unlock_customisation_header	バイクのカスタマイズ解放！
+Unlocks/unlock_megaboost_details	オプションメニューでメガブーストが解放されました！ オンにすると超強力なブーストとレーサーに。オンの間はチャレンジを達成できません。
+Unlocks/unlock_megaboost_header	メガブースト解放！
+Unlocks/unlock_megaflip_details	オプションメニューでメガフリップが解放されました！ オンにすると超高速フリップに。オンの間はチャレンジを達成できません。
+Unlocks/unlock_megaflip_header	メガフリップ解放！
+Unlocks/unlock_megaspin_details	オプションメニューでメガスピンが解放されました！ オンにすると超高速スピンに。オンの間はチャレンジを達成できません。
+Unlocks/unlock_megaspin_header	メガスピン解放！
+Unlocks/unlock_slowmo_details	オプションメニューでスローモーが解放されました！ オンにするとカメラマンの前で時間がゆっくりになります！
+Unlocks/unlock_slowmo_header	スローモー解放！
+Unlocks/unlock_tutorial1_details	スコアチャレンジとスキルチャレンジを達成して、どんどん解放しよう！
+Unlocks/unlock_tutorial1_header	基本操作 解放！
+Unlocks/unlock_tutorial2_details	チャレンジを達成して、どんどん解放しよう！
+Unlocks/unlock_tutorial2_header	T2 トリック解放！
+Unlocks/unlock_tutorial3_header	オッポスピン解放！
+Unlocks/unlock_tutorial4_details	ヘルプメニューで全トリックを確認しよう！
+Unlocks/unlock_tutorial4_header	T3 トリック解放！
+Unlocks/unlock_W2_details	ワールド選択画面に戻ってチェックしよう。
+Unlocks/unlock_W2_header	ダークウッズ解放！
+Unlocks/unlock_W3_details	ワールド選択画面に戻ってチェックしよう。
+Unlocks/unlock_W3_header	ザ・マウンテン解放！
+Unlocks/unlock_W4_details	ワールド選択画面に戻ってチェックしよう。
+Unlocks/unlock_W4_header	ダストボウル解放！
+Unlocks/unlock_W5_details	ワールド選択画面に戻ってチェックしよう。
+Unlocks/unlock_W5_header	ウェットランド解放！
+Unlocks/unlock_W6_details	ワールド選択画面に戻ってチェックしよう。
+Unlocks/unlock_W6_header	ザ・パーク解放！
+World Select/all_challenges_complete	全チャレンジ達成
+World Select/challenges_remaining	残りチャレンジ {num_challenges}
+World Select/challenges_to_unlock	解放まであとチャレンジ {num_challenges}
+World Select/world_1	フットヒルズ
+World Select/world_2	ダークウッズ
+World Select/world_3	ザ・マウンテン
+World Select/world_4	ダストボウル
+World Select/world_5	ウェットランド
+World Select/world_6	ザ・パーク
+Main Menu/back_save	戻る/保存
+Main Menu/navigate	移動
+Main Menu/cancel	キャンセル
+Main Menu/custom	カスタム ${IA.MenuPageRight}
+In Game/trick_set_1	トリックセット1
+In Game/trick_set_2	トリックセット2
+In Game/trick_set_3	トリックセット3
+Buttons/play	プレイ
+Buttons/bike	バイク
+Buttons/rider	ライダー
+Buttons/replay_tutorials	チュートリアル
+Buttons/gallery	ギャラリー
+Buttons/settings	設定
+Buttons/view_photo	写真を見る
+Buttons/resume	再開
+Buttons/restart	リスタート
+Buttons/main_menu	メインメニュー
+Buttons/next_level	次のコース
+Buttons/level_select	コース選択
+Buttons/leaderboards	ランキング
+Prompt/back	${IA.MenuBack} 戻る
+Prompt/confirm	決定 ${IA.MenuConfirm}
+Prompt/details	詳細 ${IA.MenuConfirm}
+Title/world_select	ワールド選択
+Title/level_select	コース選択
+Title/help	ヘルプ
+Leaderboard/title	ランキング
+Leaderboard/rank	順位
+Leaderboard/name	名前
+Leaderboard/score	スコア
+Leaderboard/friends	フレンド
+HUD/score	スコア
+HUD/trick_score	トリックスコア
+Pause Menu/title	ポーズ
+Tutorial Text/1_1_header	${IA.Pump} でパンプ！
+Tutorial Text/1_3_header	空中で ${IA.Lean}…
+Tutorial Text/2_1_details	${IA.LeanLeft} でバックフリップ、${IA.LeanRight} でフロントフリップ。
+Tutorial Text/3_1_header	${IA.SpinRight} を押し続けてスピン。
+Tutorial Text/4_1_details	空中で ${IA.Tricks} を使って技を出そう。
+Tutorial Text/4_3_details	${IA.Help} でいつでも全トリックを確認できる！
+Tutorial Text/5_3_details	${IA.LeanLeft}、${IA.LeanRight} でグラインド中のバランスを取ろう。
+Tutorial Text/6_3_details	${IA.LeanLeft}、${IA.LeanRight} でマニュアル中のバランスを取ろう。
+Tutorial Text/7_1_header	${IA.TrickSet2} で T2 トリック。
+Tutorial Text/7_1_details	T2 ＋ ${IA.Tricks} ＝ もっとトリック！
+Tutorial Text/8_3_details	ナイスショット！
+Tutorial Text/9_1_header	${IA.TrickSet3} で T3 トリック。
+Tutorial Text/14_1_details	${IA.SpinLeft} を押し続けてオッポスピン
+Unlocks/unlock_180_details	オプションメニューで 180 が解放されました！ オンにすると ${IA.SpinLeft} か ${IA.SpinRight} を2回押して 180 で止められます。
+Unlocks/unlock_tutorial3_details	${IA.SpinLeft} を長押しでオッポスピン！
+Prompt/restart	${IA.Reset} リスタート
+Prompt/select	選択 ${IA.MenuConfirm}
+Prompt/save	${IA.MenuSelect} 保存
+RiderSelect/title	ライダー選択
+BikeSelect/title	バイク選択
+BikeSelect/edit_colour	色を編集
+BikeSelect/edit_hue	 色相を編集
+BikeSelect/slot	 スロット
+HUD/boost	ブースト！
+HUD/racer	レーサー！
+Settings/title	設定
+Settings/controls	操作
+Settings/controls2	操作 2
+Settings/sound	サウンド
+Settings/unlocks	解放要素
+Settings/credits	クレジット
+Settings/rumble	振動
+Settings/music	音楽
+Settings/sfx	効果音
+ControlMap/spin	スピン
+ControlMap/reset	ライダーをリセット
+ControlMap/pause	ポーズ
+ControlMap/tier2	トリック T2
+ControlMap/tier3	トリック T3
+ControlMap/control_rider	ライダーの操作
+ControlMap/help	ヘルプ
+ControlMap/pump	パンプ
+ReplayTutorials/title	チュートリアル
+PopUpBox/POPUP_OK	 ${IA.MenuBack} メニュー
+PopUpBox/POPUP_RETRY	 リトライ ${IA.MenuConfirm}
+Prompt/edit	${IA.MenuSelect} 編集
+Settings/toggle_rumble_off	${IA.MenuSelect} 振動 オフ
+Settings/toggle_rumble_on	${IA.MenuSelect} 振動 オン
+Leaderboard/global	全体
+BikeSelect/part	パーツ選択
+BikeSelect/currently_selected	選択中
+Settings/toggle_unlocks_off	${IA.MenuSelect} 切り替え オフ
+Settings/toggle_unlocks_on	${IA.MenuSelect} 切り替え オン
+In Game/mega_option_on	メガオプション オン
+In Game/mega_option_off	メガオプション オフ
+Leaderboard/near	自分の周辺
+Leaderboard/connect	${IA.MenuSelect} を押してランキングを表示
+HelpBox/restart	${IA.Reset} リスタート
+HelpBox/pause	${IA.Pause} ポーズ
+HelpBox/help	${IA.Help} ヘルプ
+ControlMap/oppo_spin	オッポスピン
+Buttons/exit	終了
+ControlMap/tricks	トリック
+Tutorial Text/9_1_details	T3 ＋ ${IA.Tricks} ＝ もっとトリック！
+Tutorial Text/4_1_header	${IA.Tricks} でトリック。
+Tutorial Text/4_2_details	空中で ${IA.Tailwhip} を押し続けてテールウィップ。
+Tutorial Text/10_1_details	トリックの入力方向を押し続けると、どの技もキープできる！
+Tutorial Text/7_2_details	${IA.TrickSet2} と ${IA.Decade} でディケイド。
+Tutorial Text/12_2_details	1回の走行でレーサーを2回決めよう。ジャンプの頂上で ${IA.LeanRight}！
+Tutorial Text/12_3_details	${IA.LeanLeft} でブースト、${IA.LeanRight} でレーサー
+Tutorial Text/12_1_details	${IA.LeanLeft} でブースト、${IA.LeanRight} でレーサー
+Tutorial Text/9_2_details	${IA.TrickSet3} と ${IA.Darkside} でダークサイド。
+Tutorial Text/2_3_details	${IA.LeanLeft} か ${IA.LeanRight} を押し続けると回転が増える！
